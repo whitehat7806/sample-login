@@ -1,6 +1,6 @@
 # Spring Boot Login API
 
-## 📖 About This Project
+## About This Project
 
 This is a session-based REST API built with **Java** and **Spring Boot**. It's a backend
 authentication system that lets users register, log in, view their profile, change their
@@ -10,7 +10,7 @@ It uses an in-memory **H2 Database** for quick setup and testing, and is built w
 It demonstrates DTOs, request validation, custom exception handling, a standardized JSON
 response envelope, and server-side session management via Spring's `HttpSession`.
 
-## ⚙️ Core Technologies
+## Core Technologies
 
 - **Java 17+**
 - **Spring Boot** (Spring Web, Spring Data JPA, Spring Validation)
@@ -20,7 +20,7 @@ response envelope, and server-side session management via Spring's `HttpSession`
 
 ---
 
-## 🚀 Functionalities
+## Functionalities
 
 ### 1. User Registration
 - Requires first name, a valid email, and a password of at least 6 characters. Last name is optional.
@@ -43,7 +43,7 @@ response envelope, and server-side session management via Spring's `HttpSession`
 
 ---
 
-## 📡 API Endpoints
+## API Endpoints
 
 | Method | Endpoint                     | Description                        | Auth Required? |
 |--------|-------------------------------|-------------------------------------|-----------------|
@@ -57,7 +57,7 @@ All endpoints return: `{ "success": boolean, "message": string, "data": object }
 
 ---
 
-## 🧪 Testing with Postman
+## Testing with Postman
 
 A ready-made `postman_collection.json` is included, with both happy-path and negative
 scenarios (duplicate email, wrong password, unauthorized access).
@@ -72,7 +72,7 @@ To test the "unauthorized" negative cases, clear the `JSESSIONID` cookie in Post
 
 ---
 
-## 🛠️ Run Locally
+## Run Locally
 
 ```bash
 mvn spring-boot:run
@@ -81,8 +81,3 @@ mvn spring-boot:run
 The app starts on `http://localhost:8080`. The H2 console is available at
 `http://localhost:8080/h2-console` (JDBC URL: `jdbc:h2:mem:logindb`, user: `sa`, no password).
 
-## 🔒 Note
-
-Passwords are stored as plain text in this version to keep the training example simple and
-easy to inspect end-to-end. For a real deployment, hash passwords with BCrypt (e.g. via
-Spring Security's `PasswordEncoder`) before persisting them.
